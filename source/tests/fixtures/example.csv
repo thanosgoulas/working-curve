@@ -1,0 +1,57 @@
+Working Curve test,v1.0
+Name,"Example — alumina resins, 405 nm"
+Record test conditions,No
+Wavelength (nm),405
+Light source,DLP printer
+Cure direction,Bottom-up
+Substrate / pattern,
+Thickness instrument,
+Instrument precision (µm),
+Notes,Made-up example data for trying the app
+Layer thickness (µm),50
+Cure depth / layer,1.5
+Printing irradiance (mW/cm²),
+Compared by,
+
+Series,0.5 wt% PI
+Irradiance (mW/cm²),10
+Fit using,Means
+Value,
+Show in comparison,Yes
+Exposure time (s),In fit (1 = yes),No film (1 = yes),CD 1 (µm),CD 2 (µm),CD 3 (µm),CD 4 (µm),CD 5 (µm),CD 6 (µm)
+2,1,0,74,66,79,70,77,72
+3,1,0,101,110,104,99,112
+4.5,1,0,139,131,145,134,142,137
+7,1,0,168,180,173,165,178
+10,1,0,198,209,194,206,211,201
+15,1,0,220,233,225,216,230
+22,1,0,231,246,238,228,243
+33,1,0,238,252,236,249,245,241
+
+Series,1.0 wt% PI
+Irradiance (mW/cm²),10
+Fit using,Means
+Value,
+Show in comparison,Yes
+Exposure time (s),In fit (1 = yes),No film (1 = yes),CD 1 (µm),CD 2 (µm),CD 3 (µm),CD 4 (µm),CD 5 (µm),CD 6 (µm)
+2,1,0,80,75,85,79,81,80
+3,1,0,104,101,106,105,99,109
+4.5,1,0,122,126,131,128,126,137
+7,1,0,158,161,158,159,153,153
+10,1,0,175,178,186,172,170
+15,1,0,214,205,214,203,214
+22,1,0,211,219,215,216,219,215
+
+Series,2.0 wt% PI
+Irradiance (mW/cm²),10
+Fit using,Means
+Value,
+Show in comparison,Yes
+Exposure time (s),In fit (1 = yes),No film (1 = yes),CD 1 (µm),CD 2 (µm),CD 3 (µm),CD 4 (µm),CD 5 (µm),CD 6 (µm)
+2,1,0,71,72,77,75,73
+3,1,0,96,86,92,100,95
+4.5,1,0,112,107,105,111,105
+7,1,0,129,120,129,119,119
+10,1,0,142,131,146,140,138
+15,1,0,164,166,165,162,148,172
+22,1,0,174,172,177,168,173

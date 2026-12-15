@@ -1,0 +1,53 @@
+{
+  "applicationId": "WCURVE",
+  "version": "1.0.0",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "modes": {
+    "window": {
+      "title": "Working Curve",
+      "width": 1400,
+      "height": 900,
+      "minWidth": 1000,
+      "minHeight": 640,
+      "center": true,
+      "icon": "/resources/icon.png",
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": false,
+      "useSavedState": true,
+      "injectGlobals": false,
+      "injectClientLibrary": true,
+      "injectScript": "/resources/js/bridge.js"
+    }
+  },
+  "cli": {
+    "binaryName": "Working-Curve",
+    "resourcesPath": "/resources/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
+    "clientLibrary": "/resources/js/neutralino.js"
+  },
+  "nativeAllowList": [
+    "app.*",
+    "os.*",
+    "filesystem.*",
+    "window.*",
+    "events.*"
+  ],
+  "dataLocation": "system",
+  "storageLocation": "system"
+}

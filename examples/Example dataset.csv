@@ -1,0 +1,26 @@
+﻿Working Curve test,v1.0
+Name,Example_Data
+Record test conditions,Yes
+Wavelength (nm),405
+Light source,"ADT-Ceram-D-D96, Guangdong Adventure AM Co. Ltd., Guandong, China"
+Cure direction,Top-down
+Substrate / pattern,Soda lime glass slide 24x76x1mm
+Thickness instrument,"MDC-25SX, Mitutoyo Corp., Kanagawa, Japan"
+Instrument precision (µm),2
+Notes,"DOWANOL™ TPM Glycol Ether wash, no post-cure, ambient conditions."
+Layer thickness (µm),40
+Cure depth / layer,1.5
+Printing irradiance (mW/cm²),
+Compared by,
+
+Series,50 vol.% 8YSZ in HDDA TMP(EO)3TA
+Irradiance (mW/cm²),17.64
+Fit using,Means
+Value,
+Show in comparison,Yes
+Exposure time (s),In fit (1 = yes),No film (1 = yes),CD 1 (µm),CD 2 (µm),CD 3 (µm),CD 4 (µm),CD 5 (µm)
+2,1,0,94,93,95,95,95
+4,1,0,120,121,119,122,118
+6,1,0,145,145,146,145,144
+8,1,0,154,156,158,159,159
+10,1,0,167,167,164,164,166

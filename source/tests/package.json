@@ -1,0 +1,10 @@
+{
+  "name": "working-curve-tests",
+  "private": true,
+  "version": "1.0.0",
+  "license": "SEE LICENSE IN ../../LICENCE.md",
+  "devDependencies": {
+    "axe-core": "4.14.0",
+    "tsx": "4.23.15"
+  }
+}

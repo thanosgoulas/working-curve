@@ -1,0 +1,11 @@
+{
+  "name": "working-curve-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Windows wrapper (Neutralinojs) for Working Curve 1.0",
+  "author": "Dr Athanasios (Thanos) Goulas <thanosgoulas@outlook.com>",
+  "license": "SEE LICENSE IN ../LICENCE.md",
+  "devDependencies": {
+    "@neutralinojs/neu": "11.8.0"
+  }
+}
