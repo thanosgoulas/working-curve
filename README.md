@@ -12,8 +12,6 @@ Find the **penetration depth (D<sub>p</sub>)** and **critical energy (E<sub>c</s
 2. Unzip it and double-click **`Working Curve v1.0.exe`**. There is nothing to install.
 3. If Windows says "Windows protected your PC", click **More info → Run anyway**. The app is safe, it just isn't code-signed.
 
-No Windows? Open `index.html` from this page in any web browser.
-
 ## How to use it
 
 1. **Cure films** of your resin at several exposure times (for example 2, 3, 4.5, 7, 10 s) and measure their thickness. Five or more films per time is best.
