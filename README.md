@@ -1,5 +1,7 @@
 # Working Curve
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217505.svg)](https://doi.org/10.5281/zenodo.25217505)
+
 Find the **penetration depth (D<sub>p</sub>)** and **critical energy (E<sub>c</sub>)** of a photocurable resin from the thickness of a few cured films. Then get the exposure time per layer for printing.
 
 ![Working Curve](docs/screenshots/working-curve.png)
@@ -41,7 +43,7 @@ Open it in the app with **Open…**, or drag it onto the window.
 
 If Working Curve helps your work, please cite it:
 
-Goulas, A. (2026). *Working Curve* (Version 1.0) [Computer software]. https://github.com/thanosgoulas/working-curve
+Goulas, A. (2026). *Working Curve* (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25217505
 
 ## Licence
 
