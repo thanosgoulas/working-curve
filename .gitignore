@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+source/desktop/bin/
+source/desktop/resources/index.html
+source/desktop/resources/js/neutralino.js
+source/desktop/.tmp/
+source/tests/shots/
+source/tests/*.result.json
+__pycache__/
+*.log
+source/desktop/resources/js/neutralino.d.ts
+*.tsbuildinfo
